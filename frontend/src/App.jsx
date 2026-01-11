@@ -12,6 +12,8 @@ function App() {
   const [queueCount, setQueueCount] = useState(0)
   const [queueItems, setQueueItems] = useState([])
 
+  const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+
   const handleSubmit = async () => {
     if (!inputText.trim()) return
 
@@ -19,7 +21,7 @@ function App() {
     setStatus(null)
 
     try {
-      const response = await fetch('http://localhost:8080/api/generate-and-queue', {
+      const response = await fetch(`${API_BASE}/api/generate-and-queue`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -53,7 +55,7 @@ function App() {
     // Poll queue status every 5 seconds
     const fetchQueue = async () => {
       try {
-        const res = await fetch('http://localhost:8080/api/queue-status')
+        const res = await fetch(`${API_BASE}/api/queue-status`)
         if (res.ok) {
           const data = await res.json()
           setQueueCount(data.count)
