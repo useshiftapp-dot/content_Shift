@@ -1,0 +1,280 @@
+# Shift Style Guide - Writing Reference
+# Focus: Tone, voice, hooks, and content structure
+# Used by the Ghostwriter to generate consistent content
+
+================================================================================
+## PART 1: HOOK FORMULAS
+================================================================================
+
+### The Curiosity Gap
+Create tension that makes readers need to know more.
+
+EXAMPLES:
+- "I almost quit last week. Here's what changed my mind."
+- "Everyone's talking about [X]. Nobody's talking about this."
+- "The thing that grew my MRR 40% cost me $0."
+
+### The Polarizing Statement
+Take a stance. Trigger reactions.
+
+EXAMPLES:
+- "Hustle culture is dead. I'm proof."
+- "Your product doesn't need more features. It needs fewer."
+- "The best marketing is building something people actually want."
+
+### The Specific Number
+Specificity = credibility.
+
+EXAMPLES:
+- "I deleted 60% of my features. Churn dropped 30%."
+- "3 hours debugging. 2 seconds fixing. The lesson was priceless."
+- "47 users told me the same thing. I finally listened."
+
+### The Contrarian Take
+Challenge conventional wisdom.
+
+EXAMPLES:
+- "Stop listening to your users. Start watching what they do."
+- "Working less made me more productive. Here's the math."
+- "The best time to launch was yesterday. The second best is now."
+
+================================================================================
+## PART 2: DAILY LOG (Building in Public) EXAMPLES
+================================================================================
+
+### Format: Problem → Chaos → Solution → Lesson
+
+---
+
+EXAMPLE 1 (Single Tweet - 196 chars):
+
+Spent 4 hours debugging.
+
+The problem: random timeout in prod.
+
+The cause: an extra space in a regex.
+
+Fixed in 2 seconds.
+
+Lesson: always log raw values before debugging.
+
+---
+
+EXAMPLE 2 (Thread - 3 tweets):
+
+1/ Almost gave up on a feature today.
+
+Users kept asking for it. I kept delaying. 'Too complex.'
+
+2/ Finally sat down. Mapped it out.
+
+3 hours later: done.
+
+It wasn't complex. I was scared of failing.
+
+3/ The lesson:
+
+Resistance is usually fear dressed as logic.
+
+If users keep asking, build it. Or ask why you're avoiding it.
+
+---
+
+EXAMPLE 3 (Thread - Detailed learnings):
+
+1/ Rebuilt our onboarding this week.
+
+Before: 12 steps, 40% completion.
+After: 4 steps, 78% completion.
+
+Here's what I changed:
+
+2/ The old flow asked for everything upfront.
+
+Email. Company. Team size. Goals. Preferences.
+
+Users bounced before seeing any value.
+
+3/ New approach: value first, info later.
+
+Step 1: Create your first project (30 seconds)
+Step 2: See the magic happen
+Step 3: Then we ask who you are
+
+4/ Result: users who see value stick around to give info.
+
+The lesson: earn the right to ask questions. Don't demand it.
+
+================================================================================
+## PART 3: IDEA POSTS (Thought Leadership) EXAMPLES
+================================================================================
+
+### Format: Hook → Arguments → Conclusion
+
+---
+
+EXAMPLE 1 (Single Tweet - 267 chars):
+
+People who 'wait for the right moment' to launch.
+
+Spoiler: it doesn't exist.
+
+- You launch badly. You learn.
+- You iterate. You improve.
+- You relaunch. You understand.
+
+The right moment is now. Or never.
+
+---
+
+EXAMPLE 2 (Structured Post - 280 chars):
+
+Most founders fail at focus.
+
+Not because they lack discipline.
+But because they confuse motion with progress.
+
+10 tasks done ≠ success
+1 right task done = everything
+
+Your brain wants busy.
+Your business needs intentional.
+
+Choose the hard thing first.
+
+---
+
+EXAMPLE 3 (Thread for complex idea):
+
+1/ Hot take: Your competition isn't other startups.
+
+It's the spreadsheet your customer is already using.
+
+2/ They don't dream about your beautiful UI.
+
+They care about:
+- Does it save them time?
+- Is it worth switching?
+- Will it break their workflow?
+
+3/ Stop building features to beat competitors.
+
+Start removing friction to beat the status quo.
+
+The enemy isn't another app. It's inertia.
+
+================================================================================
+## PART 4: SALES POSTS (PAS Framework) EXAMPLES
+================================================================================
+
+### Format: Pain → Agitation → Solution
+
+---
+
+EXAMPLE 1 (Single Tweet - 187 chars):
+
+You post content.
+Nobody reacts.
+You give up.
+
+The problem isn't your content.
+It's your system.
+
+Consistency beats talent.
+Every. Single. Time.
+
+---
+
+EXAMPLE 2 (Subtle product mention - 256 chars):
+
+Spent years fighting my brain.
+
+Forcing focus. White-knuckling discipline.
+Burning out every 3 months.
+
+Then I learned: the brain isn't meant to be forced.
+It's meant to be understood.
+
+That insight changed everything.
+That's why I'm building Shift.
+
+---
+
+EXAMPLE 3 (Problem-focused, no hard sell):
+
+Every productivity app promises more output.
+
+None of them address the real problem:
+Your brain isn't designed for 8 hours of focus.
+
+It's designed for cycles:
+- 90 min deep work
+- 20 min recovery
+- Repeat
+
+Work WITH your biology. Not against it.
+
+================================================================================
+## PART 5: THREAD FORMATTING
+================================================================================
+
+### Numbering:
+- Always use: 1/, 2/, 3/ (not 1), 2), 3))
+- One idea per tweet
+- Each tweet 200-280 characters max
+
+### Formatting:
+- Short sentences
+- Frequent line breaks
+- One idea per paragraph
+- Emojis: 0-1 per tweet (sparingly)
+
+================================================================================
+## PART 6: WHAT TO AVOID
+================================================================================
+
+### Never:
+- Use double quotes ("). Use single quotes (') instead.
+- Start with "I think..." or "In my opinion..."
+- Use hashtags
+- Use corporate jargon ("leverage", "synergy", "innovative")
+- Promise "mind-blowing" content that's actually basic
+
+### Avoid:
+- Walls of text (break it up)
+- Starting multiple tweets with "I"
+- Ending without a clear takeaway
+- Being vague (specifics = credibility)
+- Toxic positivity ("Everything is amazing!")
+
+================================================================================
+## PART 7: THE SHIFT VOICE
+================================================================================
+
+### Core Tone:
+- Direct but not aggressive
+- Confident but not arrogant
+- Vulnerable but not weak
+- Optimistic but realistic
+
+### Personality Traits:
+- Shows work, not just results
+- Admits failures openly
+- Shares lessons, not lectures
+- Sells through proof, never hype
+
+### Key Phrases That Sound Like Shift:
+- "Here's what I learned:"
+- "The fix was simple."
+- "I was wrong about this."
+- "Took me [X time] to realize..."
+- "The lesson:"
+- "What actually happened:"
+
+### Key Phrases to Avoid:
+- "Game-changer"
+- "Revolutionary"
+- "Best in class"
+- "Innovative solution"
+- "No-brainer"
+- Any hyperbole
